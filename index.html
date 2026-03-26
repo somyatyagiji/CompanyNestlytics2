@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NESTLYTICS - United by Curiosity</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-circle">
+                    <img src="nestlytics logo.jpg" alt="NESTLYTICS Logo" class="logo-img">
+                </div>
+            </div>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#features" class="nav-link" id="featureLink">Features</a></li>
+                <li><a href="#network" class="nav-link">Network</a></li>
+                <li><a href="#university" class="nav-link">University</a></li>
+                <li><a href="Aboutus.html" class="nav-link">About Us</a></li>
+            </ul>
+            
+            <div class="nav-buttons">
+                <button class="btn-join" id="joinBtn">Join Community</button>
+                <button class="btn-login" id="loginBtn">Login</button>
+                <button class="btn-signup" id="signupBtn">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeModal">&times;</span>
+            
+            <!-- Login Form -->
+            <div id="loginFormContainer">
+                <h2>Welcome Back</h2>
+                <form id="authForm">
+                    <input type="email" placeholder="Email address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-auth">Login</button>
+                </form>
+                
+                <div class="divider">
+                    <span>or continue with</span>
+                </div>
+                
+                <div class="social-login">
+                    <a href="#" class="social-btn google-btn" title="Sign in with Google">
+                        <i class="fab fa-google"></i>
+                    </a>
+                    <a href="#" class="social-btn twitter-btn" title="Sign in with Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-btn linkedin-btn" title="Sign in with LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                
+                <p class="modal-toggle">Don't have an account? <a href="#" id="toggleSignup">Sign Up</a></p>
+            </div>
+            
+            <!-- Signup Form -->
+            <div id="signupForm" class="hidden">
+                <h2>Create Account</h2>
+                <form id="signupFormElement">
+                    <input type="text" placeholder="Full name" required>
+                    <input type="email" placeholder="Email address" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-auth">Create Account</button>
+                </form>
+                
+                <div class="divider">
+                    <span>or sign up with</span>
+                </div>
+                
+                <div class="social-login">
+                    <a href="#" class="social-btn google-btn" title="Sign up with Google">
+                        <i class="fab fa-google"></i>
+                    </a>
+                    <a href="#" class="social-btn twitter-btn" title="Sign up with Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-btn linkedin-btn" title="Sign up with LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+                
+                <p class="modal-toggle">Already have an account? <a href="#" id="toggleLogin">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">UNITED BY CURIOSITY</span>
+            </h1>
+            <p class="hero-subtitle">A student-led community focused on career clarity and structured learning.
+Guiding you step by step toward real growth in technology.</p>
+            <button class="btn-primary" id="becomeMemberBtn">Become a Member</button>
+                <!-- Chevron down element removed -->
+        </div>
+    </section>
+
+    <!-- Community Expansion Section -->
+    <section id="features" class="section community-expansion">
+        <div class="section-container">
+            <h2 class="section-title">Build the NESTLYTICS Network</h2>
+            <p class="section-subtitle">Communities growing across India, welcoming you</p>
+            <div class="cards-grid">
+                <!-- Agra Card -->
+                <div class="card-item">
+                    <div class="card-image agra-bg">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Agra</h3>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Growing Community</span>
+                            <span class="tag neon-cyan">Active Members</span>
+                        </div>
+                        <p class="card-description">Join our thriving community in Agra, exploring data science and AI innovation.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Explore</button>
+                            <button class="btn-secondary">Join</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chandigarh Card -->
+                <div class="card-item">
+                    <div class="card-image chandigarh-bg">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chandigarh</h3>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Tech Hub</span>
+                            <span class="tag neon-cyan">100+ Members</span>
+                        </div>
+                        <p class="card-description">Connect with innovators in Chandigarh's vibrant tech ecosystem.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Explore</button>
+                            <button class="btn-secondary">Join</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Your City Here Card -->
+                <div class="card-item">
+                    <div class="card-image placeholder-bg">
+                        <div class="card-overlay"></div>
+                        <div class="placeholder-content">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Your City Here</h3>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Coming Soon</span>
+                            <span class="tag neon-cyan">Be a Pioneer</span>
+                        </div>
+                        <p class="card-description">Help us bring NESTLYTICS to your city and build a community.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Learn More</button>
+                            <button class="btn-secondary">Start Here</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- College Network Section -->
+    <section id="university" class="section college-network">
+        <div class="section-container">
+            <h2 class="section-title">Our College Network</h2>
+            <p class="section-subtitle">Established chapters spreading knowledge and innovation</p>
+            <div class="cards-grid">
+                <!-- I.E.T. Agra Card -->
+                <div class="card-item">
+                    <div class="card-image college-1-bg">
+                        <div class="card-overlay"></div>
+                        <div class="location-badge">
+                            <i class="fas fa-map-pin"></i> Agra, UP
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>I.E.T. Agra</h3>
+                        <p class="college-affiliate">DBRAU</p>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Active Chapter</span>
+                            <span class="tag neon-cyan">Since 2024</span>
+                        </div>
+                        <p class="card-description">Leading innovation and AI research in Agra's engineering college.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Visit Campus</button>
+                            <button class="btn-secondary">Contact</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chandigarh University Card -->
+                <div class="card-item">
+                    <div class="card-image college-2-bg">
+                        <div class="card-overlay"></div>
+                        <div class="location-badge">
+                            <i class="fas fa-map-pin"></i> Chandigarh
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chandigarh University</h3>
+                        <p class="college-affiliate">Punjab</p>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Flagship Chapter</span>
+                            <span class="tag neon-cyan">200+ Members</span>
+                        </div>
+                        <p class="card-description">Pioneering data science education and community building.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Visit Campus</button>
+                            <button class="btn-secondary">Contact</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Your College Here Card -->
+                <div class="card-item">
+                    <div class="card-image college-placeholder-bg">
+                        <div class="card-overlay"></div>
+                        <div class="placeholder-content">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Your College Here</h3>
+                        <p class="college-affiliate">Partner with NESTLYTICS</p>
+                        <div class="card-tags">
+                            <span class="tag neon-purple">Call for Partners</span>
+                            <span class="tag neon-cyan">Expand Network</span>
+                        </div>
+                        <p class="card-description">Join our network and bring NESTLYTICS to your institution.</p>
+                        <div class="card-actions">
+                            <button class="btn-secondary">Learn More</button>
+                            <button class="btn-secondary">Partner</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team & Mentoring Section -->
+    <section id="network" class="section team-mentoring">
+        <div class="section-container">
+            <!-- Meet the Team -->
+            <div class="team-subsection">
+                <h2 class="section-title">Meet the Team</h2>
+                <p class="section-subtitle">Visionary leaders driving NESTLYTICS forward</p>
+                <div class="team-grid">
+                    <!-- Team Members -->
+                    <div class="team-member">
+                        <div class="member-avatar">AK</div>
+                        <h4>Arjun Kumar</h4>
+                        <p class="member-role">Founder & CEO</p>
+                        <p class="member-bio">Passionate about building communities around AI and data.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">SG</div>
+                        <h4>Sophia Gupta</h4>
+                        <p class="member-role">Co-Founder</p>
+                        <p class="member-bio">Drives innovation and community engagement initiatives.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">RV</div>
+                        <h4>Rahul Verma</h4>
+                        <p class="member-role">Tech Lead</p>
+                        <p class="member-bio">Expert in ML systems and scalable solutions.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">PM</div>
+                        <h4>Priya Mishra</h4>
+                        <p class="member-role">Community Manager</p>
+                        <p class="member-bio">Nurtures and grows the global community network.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">DK</div>
+                        <h4>Dev Kapoor</h4>
+                        <p class="member-role">Educational Director</p>
+                        <p class="member-bio">Designs curriculum and learning pathways.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">NS</div>
+                        <h4>Nina Singh</h4>
+                        <p class="member-role">Partnerships Lead</p>
+                        <p class="member-bio">Builds strategic partnerships with organizations.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">AJ</div>
+                        <h4>Aditya Jain</h4>
+                        <p class="member-role">Analytics Lead</p>
+                        <p class="member-bio">Drives data-driven decision making for NESTLYTICS.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">MK</div>
+                        <h4>Maya Khanna</h4>
+                        <p class="member-role">Events Coordinator</p>
+                        <p class="member-bio">Organizes hackathons and workshops worldwide.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">VK</div>
+                        <h4>Vikram Sharma</h4>
+                        <p class="member-role">Research Lead</p>
+                        <p class="member-bio">Explores cutting-edge AI and data science research.</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">RP</div>
+                        <h4>Rishita Patel</h4>
+                        <p class="member-role">Social Media Manager</p>
+                        <p class="member-bio">Amplifies NESTLYTICS voice across platforms.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mentoring & Guidance -->
+            <div class="mentoring-subsection">
+                <h2 class="section-title">Mentoring & Guidance</h2>
+                <p class="section-subtitle">Your pathway to success in tech and innovation</p>
+                <div class="faq-grid">
+                    <div class="faq-card">
+                        <div class="faq-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Personalized Mentoring</h3>
+                        <p>Receive structured guidance from seniors and mentors who help you choose the right domain, build strong fundamentals, and stay consistent in your learning journey. Regular doubt sessions ensure you are never stuck or confused.</p>
+                    </div>
+                    <div class="faq-card">
+                        <div class="faq-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Innovation Workshops</h3>
+                        <p>Participate in focused learning sessions designed to introduce core domains like Web Development, Programming, AI, and emerging technologies. Each workshop provides a clear roadmap on how to start, what to prioritize, and how to progress step by step.</p>
+                    </div>
+                    <div class="faq-card">
+                        <div class="faq-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Community Benefits</h3>
+                        <p>Become part of a supportive student-driven environment where collaboration, discussion, and shared growth are encouraged. Get access to structured modules, curated resources, and peer learning that keeps you motivated and accountable.</p>
+                    </div>
+                    <div class="faq-card">
+                        <div class="faq-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Student Growth</h3>
+                        <p>Develop technical skills, discipline, and confidence through consistent practice and guided sessions. Nestlytics helps you transform confusion into clarity and prepares you to move forward with direction and purpose.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section about">
+        <div class="section-container">
+            <div class="about-logo">
+                <div class="logo-circle-about">
+                    <img src="nestlytics logo.jpg" alt="NESTLYTICS Logo" class="logo-img">
+                </div>
+            </div>
+            <h2 class="section-title">About NESTLYTICS</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>NESTLYTICS is a youth-driven community united by curiosity and passion for data, AI, and innovation. We believe in the power of collective learning and peer mentorship to transform the future of technology.</p>
+                    <p>Our mission is to create inclusive spaces where students and professionals can explore emerging technologies, build meaningful projects, and establish connections that last a lifetime.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Active Members</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+ Cities</h3>
+                            <p>Community Chapters</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Events Hosted</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>NESTLYTICS</h4>
+                <p>Building a community passionate about data, AI, and innovation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#network">Network</a></li>
+                    <li><a href="#university">University</a></li>
+                    <li><a href="Aboutus.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="https://www.linkedin.com/company/nestlytics/">LinkedIn</a></li>
+                    <li><a href="https://www.instagram.com/nestlytics/">Instagram</a></li>
+                    <li><a href="https://youtube.com/@nestlytics?si=iDWxgSGymL1lGwvD">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NESTLYTICS. All rights reserved. United by Curiosity.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
